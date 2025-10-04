@@ -1,0 +1,22 @@
+package model;
+
+import javax.persistence.Entity;
+import javax.persistence.Id;
+import javax.persistence.Table;
+
+@Entity
+@Table(name = "User")
+public class Usuario {
+	@Id
+	private int cod_usua;
+	private String name_usua;
+	private String ape_usua;
+	private String usr_usua;
+	private String cla_usua;
+	private String fna_usua;
+	private int idTipo;
+	private int est_usua;
+}
+
+
+
